@@ -1,6 +1,6 @@
 # Airport Assistant – rövid jegyzet
 
-## Idáig jutottam
+## Haladás
 - Level 2: saját backend, az app ezen keresztül megy (nem közvetlen GeoDB).
 - Két modul: Android app (`app`) és Spring Boot backend (`backend`).
 - Backend alap URL: `http://localhost:8081`
