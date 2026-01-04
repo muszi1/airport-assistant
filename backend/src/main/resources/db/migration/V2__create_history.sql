@@ -1,0 +1,7 @@
+CREATE TABLE history (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    username VARCHAR(255) NOT NULL,
+    searched_city VARCHAR(255) NOT NULL,
+    searched_at TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+    CONSTRAINT pk_history PRIMARY KEY (id)
+);

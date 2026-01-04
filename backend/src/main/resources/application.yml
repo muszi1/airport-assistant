@@ -1,0 +1,26 @@
+server:
+  port: ${PORT:8081}
+
+spring:
+  application:
+    name: city-service
+  datasource:
+    url: jdbc:mariadb://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:citydb}?useSSL=false&serverTimezone=UTC
+    username: ${DB_USER:city}
+    password: ${DB_PASSWORD:city}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+geodb:
+  base-url: ${GEODB_BASE_URL:https://geodb-free-service.wirefreethought.com/v1/}
+  default-country: ${GEODB_DEFAULT_COUNTRY:} #  keresés ország filter nélkül ha = ures
+  limit: ${GEODB_LIMIT:5}
